@@ -1,0 +1,19 @@
+{"seq": 1, "device": "cab-A", "kind": "latch", "at": 0, "slot": "A1", "epoch": 5, "closed": true}
+{"seq": 2, "device": "cab-A", "kind": "bms", "at": 2, "slot": "A1", "epoch": 5, "pack": "P15", "model": "G40", "wh": 1300, "temp": 18, "refs": [1]}
+{"seq": 3, "device": "cab-B", "kind": "bms", "at": 3, "slot": "B1", "epoch": 1, "pack": "P27", "model": "G40", "wh": 1650, "temp": 17}
+{"seq": 4, "device": "desk", "kind": "reserve", "at": 8, "booking": "N-4", "model": "G40", "at_least_wh": 1740, "due": 1300}
+{"seq": 5, "device": "desk", "kind": "reserve", "at": 10, "booking": "N-5", "model": "G40", "at_least_wh": 1910, "due": 1800}
+{"seq": 6, "device": "cab-A", "kind": "charging", "at": 11, "slot": "A1", "epoch": 5, "charge": "h5", "requested_w": 1400, "refs": [2]}
+{"seq": 7, "device": "cab-B", "kind": "draw", "at": 13, "slot": "B1", "epoch": 1, "w": 1150, "refs": [3]}
+{"seq": 8, "device": "supply", "kind": "branch_draw", "at": 20, "w": 2520, "refs": [6, 7]}
+{"seq": 9, "device": "cab-A", "kind": "link", "at": 24, "up": false}
+{"seq": 10, "device": "cab-A", "kind": "command_receipt", "at": 30, "command": "stop-h5", "slot": "A1", "epoch": 5, "operation": "stop", "stage": "received", "refs": [6]}
+{"seq": 11, "device": "supply", "kind": "branch_draw", "at": 47, "w": 2480, "refs": [7, 10]}
+{"seq": 12, "device": "cab-A", "kind": "bms", "at": 55, "arrived": 170, "slot": "A1", "epoch": 5, "pack": "P15", "model": "G40", "wh": 1325, "temp": 4, "refs": [2]}
+{"seq": 13, "device": "cab-A", "kind": "latch", "at": 71, "arrived": 166, "slot": "A1", "epoch": 6, "closed": true}
+{"seq": 14, "device": "cab-A", "kind": "bms", "at": 82, "arrived": 171, "slot": "A1", "epoch": 6, "pack": "P29", "model": "G40", "wh": 1550, "temp": 5, "refs": [13]}
+{"seq": 15, "device": "supply", "kind": "branch_draw", "at": 172, "w": 1110, "refs": [7, 14]}
+{"seq": 16, "device": "cab-B", "kind": "pickup_request", "at": 400, "slot": "B1", "epoch": 1, "pack": "P27", "booking": "N-4", "action_id": "door-41", "refs": [3, 4]}
+{"seq": 17, "device": "cab-B", "kind": "command_receipt", "at": 401, "command": "door-41", "slot": "B1", "operation": "pickup", "stage": "received", "refs": [16]}
+{"seq": 18, "device": "cab-B", "kind": "detach", "at": 406, "action_id": "door-41", "slot": "B1", "epoch": 1, "pack": "P27", "refs": [17]}
+{"seq": 19, "device": "cab-B", "kind": "latch", "at": 408, "slot": "B1", "action_id": "door-41", "closed": true, "refs": [18]}

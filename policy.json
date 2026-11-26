@@ -1,0 +1,15 @@
+{
+  "limit_w": 2600,
+  "clock": "场站本地秒",
+  "pack_models": {
+    "G40": {
+      "capacity_wh": 2400,
+      "charge_w": 1400,
+      "cold_w": 700,
+      "cold_below_c": 10
+    }
+  },
+  "unknown_reserved_w": 1400,
+  "booking_tie": "到期较早优先，同期按收件顺序",
+  "power_tolerance_w": 30
+}

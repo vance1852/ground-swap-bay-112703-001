@@ -1,0 +1,26 @@
+{
+  "cab-A": {
+    "slots": [
+      "A1",
+      "A2"
+    ],
+    "branch": "east",
+    "meter": "branch",
+    "stop_bound_s": 120
+  },
+  "cab-B": {
+    "slots": [
+      "B1"
+    ],
+    "branch": "east",
+    "meter": "slot",
+    "stop_bound_s": 60
+  },
+  "desk": {
+    "kind": "shift"
+  },
+  "supply": {
+    "kind": "meter",
+    "branch": "east"
+  }
+}
