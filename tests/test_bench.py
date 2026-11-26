@@ -44,4 +44,5 @@ def material_contract(self, rows):
     self.assertGreater(rows[10]["w"], rows[6]["w"])
     self.assertEqual(rows[9]["stage"], "received")
     self.assertLess(rows[11]["epoch"], rows[13]["epoch"])
-    self.assertEqual(rows[15]["action_id"], rows[-2]["action_id"])
+    self.assertEqual(rows[15]["action_id"], rows[17]["action_id"])
+    self.assertLess(rows[-1]["epoch"], rows[13]["epoch"])
